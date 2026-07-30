@@ -1,0 +1,3 @@
+softcod5_amk - database name
+softcod5_amkuser - user
+XperiaX10@123 - Password
